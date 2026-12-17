@@ -6,10 +6,10 @@
 
 ## 必要な環境
 
-- Linux
-- Python 3.10 以上
+- Ubuntu 24.04
+- Python 3.10、3.11、3.12、3.13、3.14
 
-追加のPythonライブラリは必要ありません。
+GitHub ActionsではUbuntu 24.04上で、上記の5つのPythonバージョンを使ってテストしています。追加のPythonライブラリは必要ありません。
 
 ## インストール
 
@@ -70,7 +70,7 @@ $ seq -2 12 | ./rangefilter 0 10
 $ python3 -m unittest discover -s tests -v
 ```
 
-GitHub Actionsでは、pushおよびpull request時にUbuntu環境でPython 3.10〜3.14のテストを実行します。
+GitHub Actionsでは、pushおよびpull request時にUbuntu 24.04環境でPython 3.10、3.11、3.12、3.13、3.14のテストを実行します。
 
 ## ライセンス
 
